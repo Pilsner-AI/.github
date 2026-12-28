@@ -30,8 +30,10 @@ share the same host state.
 - **Operate at team scale:** deploy Hub and optional Enterprise management on infrastructure you control.
 - **Read the design:** start with the public [documentation](https://pilsner.app/docs), then compare the supported workflows on the [comparison page](https://pilsner.app/compare).
 
-### Community
+### One product, one release stream
 
-The Community edition is intended to remain independently usable. See the
-[security model](https://pilsner.app/security), [documentation](https://pilsner.app/docs),
-and [download page](https://pilsner.app/download).
+Pilsner is one product. The self-hosted core remains independently usable, and
+Enterprise capabilities unlock through licensing in the same release line. See
+the [security model](https://pilsner.app/security),
+[documentation](https://pilsner.app/docs), and
+[download page](https://pilsner.app/download).

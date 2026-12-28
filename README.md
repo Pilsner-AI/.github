@@ -1,7 +1,5 @@
-# Pilsner organization profile source
+# Pilsner organization profile
 
-This directory is the source for the public `Pilsner-AI/.github` profile repository.
-
-The organization repository was created at <https://github.com/Pilsner-AI/.github>.
-The GitHub App currently has no contents permission on that new repository, so
-publish `profile/` there after the installation is granted access to `.github`.
+This repository contains the public profile and shared brand assets for
+Pilsner-AI. The product lives in [Pilsner](https://github.com/Pilsner-AI/Pilsner);
+this repository supplies the organization landing page and reusable imagery.
