@@ -25,7 +25,7 @@ share the same host state.
 
 ### Find your way around
 
-- **Run locally:** build the Community workspace and start with `pilsner onboard`.
+- **Run locally:** build Pilsner and start with `pilsner onboard`.
 - **Bring your history:** import Paseo snapshots, T3 Code transcripts and native provider sessions.
 - **Operate at team scale:** deploy Hub and optional Enterprise management on infrastructure you control.
 - **Read the design:** start with the public [documentation](https://pilsner.app/docs), then compare the supported workflows on the [comparison page](https://pilsner.app/compare).
