@@ -19,7 +19,7 @@
   <img src="https://raw.githubusercontent.com/Pilsner-AI/.github/main/profile/product-home.png" width="900" alt="Pilsner workspace with agent sessions, Git changes and a terminal" />
 </p>
 
-Pilsner is self-hosted and provider-independent. The Rust daemon owns execution,
+Pilsner™ is self-hosted and provider-independent. The Rust daemon owns execution,
 persistence, recovery and policy while desktop, browser, mobile and CLI clients
 share the same host state.
 
@@ -37,3 +37,5 @@ Enterprise capabilities unlock through licensing in the same release line. See
 the [security model](https://pilsner.app/security),
 [documentation](https://pilsner.app/docs), and
 [download page](https://pilsner.app/download).
+
+Pilsner is a trademark of MCP Capital LLC.
